@@ -2,6 +2,16 @@
 
 **Status: Ongoing Project — Work in Progress**
 
+**Dataset attribution**
+
+Dataset source: Frank Xu, Digital Forensics Lab.
+Repository: https://github.com/frankwxu/digital-forensics-lab
+Licence: Apache License 2.0.
+
+**contribution**
+
+This laboratory report documents an independent practical exercise conducted using the referenced training dataset. The examination procedures, screenshots, observations, findings and conclusions were produced as part of my own learning activities.
+
 ## Overview
 
 This repository documents my practical learning in Digital Forensics and Incident Response (DFIR).
